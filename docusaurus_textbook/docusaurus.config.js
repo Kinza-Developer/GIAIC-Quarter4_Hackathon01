@@ -112,6 +112,7 @@ const config = {
               },
               {
                 label: "LinkedIN",
+                href: "https://www.linkedin.com/in/kinza-muhammad-ayub-23a6492ba/",
               },
               {
                 label: "(X)Twitter",
