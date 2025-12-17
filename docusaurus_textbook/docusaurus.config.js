@@ -15,7 +15,7 @@ const config = {
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
   organizationName: "Kinza",
-  projectName: "physical-ai-humanoid-robotics-textbook", 
+  projectName: "physical-ai-humanoid-robotics-textbook",
   deploymentBranch: "gh-pages",
 
   onBrokenLinks: "throw",
@@ -112,7 +112,6 @@ const config = {
               },
               {
                 label: "LinkedIN",
-                href: "https://www.linkedin.com/in/mahnoor-m-ayub-61134a2ba/",
               },
               {
                 label: "(X)Twitter",
