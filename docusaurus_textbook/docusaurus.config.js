@@ -7,15 +7,15 @@ const config = {
   favicon: "img/favicon.ico",
 
   // Set the production url of your site here
-  url: "https://HafizaDeveloper.github.io",
+  url: "https://Kinza-Developer.github.io",
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
   baseUrl: "/",
 
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
-  organizationName: "Mahnoor", // Usually your GitHub org/user name.
-  projectName: "physical-ai-humanoid-robotics-textbook", // Usually your repo name.
+  organizationName: "Kinza",
+  projectName: "physical-ai-humanoid-robotics-textbook", 
   deploymentBranch: "gh-pages",
 
   onBrokenLinks: "throw",
@@ -72,7 +72,7 @@ const config = {
             label: "Textbook",
           },
           {
-            href: "https://github.com/HafizaDeveloper",
+            href: "https://github.com/Kinza-Developer",
             label: "GitHub",
             position: "right",
           },
@@ -124,12 +124,12 @@ const config = {
             items: [
               {
                 label: "GitHub",
-                href: "https://github.com/HafizaDeveloper",
+                href: "https://github.com/Kinza-Developer",
               },
             ],
           },
         ],
-        copyright: `Copyright � ${new Date().getFullYear()} Physical AI & Humanoid Robotics Textbook, Built with by Mahnoor.`,
+        copyright: `Copyright � ${new Date().getFullYear()} Physical AI & Humanoid Robotics Textbook, Built with by Kinza.`,
       },
       prism: {
         theme: prismThemes.github,
